@@ -4,4 +4,4 @@ commonLabels:
   app.kubernetes.io/name: cloudnative-pg
 resources:
   - ../../configurations/clusterimagecatalog
-  - github.com/cloudnative-pg/postgis-containers/image-catalogs?ref=282fa41dba195957dc1b5c9900b76459068f1151 # branch=main
+  - github.com/cloudnative-pg/postgis-containers/image-catalogs?ref=899ad1039c722e4a1cebad3f476462a2ff23fbcd # branch=main
